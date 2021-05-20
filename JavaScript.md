@@ -49,7 +49,7 @@ JavaScript可以通過不同的方式“顯示”數據：
 </table>
 
 
-<<img src="wp109b/blob/main/homework/Note/JS/picture/運算字元.PNG" alt="picture">>
+<<img src="https://github.com/brian891005/wp109b/blob/main/homework/Note/JS/picture/%E9%81%8B%E7%AE%97%E5%AD%97%E5%85%83.PNG" alt="picture">>
 
 # JavaScript在HTML中放的位置
 * JavaScriptfunction放置在< head >HTML頁面
